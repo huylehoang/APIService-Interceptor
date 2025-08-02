@@ -1,5 +1,0 @@
----
-triple:          'arm64-apple-darwin'
-binary-path:     '/Users/lehoanghuy/APIService-Interceptor/build/Release-iphoneos/APIService_Interceptor.framework/APIService_Interceptor'
-relocations:     []
-...
