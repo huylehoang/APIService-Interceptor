@@ -1,0 +1,18 @@
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/NetworkRetryInterceptor.swift":
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.o"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.d"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.dia"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.swiftconstvalues"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.swiftdeps"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/UploadTargetHandler.swift":
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.swiftconstvalues"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.swiftdeps"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.o"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.d"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.dia"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/Config.swift":
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.swiftconstvalues"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.d"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.swiftdeps"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.dia"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.o"

@@ -1,0 +1,18 @@
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/ApiService/ApiError.swift":
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.o"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.swiftdeps"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.dia"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.swiftconstvalues"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.d"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SessionProgressHandlerProvider.swift":
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.dia"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.d"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.o"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.swiftdeps"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.swiftconstvalues"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SessionProvider.swift":
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.dia"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.d"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.swiftdeps"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.o"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.swiftconstvalues"

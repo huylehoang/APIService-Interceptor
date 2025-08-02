@@ -1,0 +1,18 @@
+"/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockTargetHandler.swift":
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.d"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.dia"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.swiftconstvalues"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.swiftdeps"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.o"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/MockMultipartUploadTarget.swift":
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.dia"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.swiftdeps"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.o"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.swiftconstvalues"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.d"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockDownloadTarget.swift":
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.swiftdeps"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.dia"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.swiftconstvalues"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.o"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.d"

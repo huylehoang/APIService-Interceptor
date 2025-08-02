@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/lehoanghuy/APIService-Interceptor/build/Debug-iphoneos/APIService-InterceptorTests.xctest/APIService-InterceptorTests'
+relocations:     []
+...

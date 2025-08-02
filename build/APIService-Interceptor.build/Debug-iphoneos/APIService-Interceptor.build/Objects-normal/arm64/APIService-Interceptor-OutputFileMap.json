@@ -1,0 +1,308 @@
+{
+  "" : {
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/APIService-Interceptor-master.dia",
+    "emit-module-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/APIService-Interceptor-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/APIService-Interceptor-master-emit-module.dia",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/APIService-Interceptor-master.swiftdeps"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/ApiService/ApiError.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiError~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/ApiService/ApiService.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiService~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/AccessTokenInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AccessTokenInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/ApiKeyInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ApiKeyInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/DataEncryptingInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataEncryptingInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/InterceptorPipeline.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorPipeline~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/InterceptorType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/LoggerInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/LoggerInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/MaintenaceInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MaintenaceInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/NetworkRetryInterceptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/NetworkRetryInterceptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SSLPinningDelegate.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SSLPinningDelegate~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SessionProgressHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SessionProgressHandlerProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProgressHandlerProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Session/SessionProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/SessionProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Target/EmptyDataTargetType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/EmptyDataTargetType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Target/TargetRequester.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetRequester~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Target/TargetType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/DownloadTargetHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DownloadTargetHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/MultipartUploadHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/MultipartUploadHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/StandardTargetHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/StandardTargetHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/TargetHandlerProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/TargetHandlerType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/UploadTargetHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/UploadTargetHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/AES256Encryptor.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/AES256Encryptor~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/Config.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Config~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/DataDecoder.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/Keychain.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Keychain~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/Optional+Unwrap.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/Optional+Unwrap~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/ParametersType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/ParametersType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/TokenProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TokenProvider~partial.swiftmodule"
+  }
+}

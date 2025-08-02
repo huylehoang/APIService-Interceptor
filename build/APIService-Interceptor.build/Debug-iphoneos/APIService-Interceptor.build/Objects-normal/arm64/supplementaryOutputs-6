@@ -1,0 +1,18 @@
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/TargetHandler/TargetHandlerProvider.swift":
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.dia"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.swiftdeps"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.o"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.swiftconstvalues"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/TargetHandlerProvider.d"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Utilities/DataDecoder.swift":
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.swiftconstvalues"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.dia"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.o"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.d"
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/DataDecoder.swiftdeps"
+"/Users/lehoanghuy/APIService-Interceptor/APIService-Interceptor/Interceptor/InterceptorType.swift":
+  swift-dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.swiftdeps"
+  diagnostics: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.dia"
+  object: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.o"
+  const-values: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.swiftconstvalues"
+  dependencies: "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-Interceptor.build/Objects-normal/arm64/InterceptorType.d"

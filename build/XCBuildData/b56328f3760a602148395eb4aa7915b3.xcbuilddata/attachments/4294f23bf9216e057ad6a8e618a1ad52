@@ -1,0 +1,308 @@
+{
+  "" : {
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService-InterceptorTests-master.dia",
+    "emit-module-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService-InterceptorTests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService-InterceptorTests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService-InterceptorTests-master.swiftdeps"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/APIService_InterceptorTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/APIService_InterceptorTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Session/MockSession.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSession~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Session/MockSessionProgressHandlerProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProgressHandlerProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Session/MockSessionProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockSessionProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Session/SSLPinningDelegateTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningDelegateTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Session/SSLPinningValidatorTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/SSLPinningValidatorTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/MockEmptyDataTarget.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockEmptyDataTarget~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/MockMultipartUploadTarget.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockMultipartUploadTarget~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/MockTargetType.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetType~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/MockUploadTarget.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockUploadTarget~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/TargetRequesterTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetRequesterTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Target/TargetTypeTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetTypeTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/ChainedTargetHandlerProviderTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ChainedTargetHandlerProviderTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/DownloadTargetHandlerTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DownloadTargetHandlerTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockDownloadTarget.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDownloadTarget~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockFileManager.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockFileManager~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockTargetHandler.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandler~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MockTargetHandlerProvider.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockTargetHandlerProvider~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/MultipartUploadHandlerTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MultipartUploadHandlerTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/StandardTargetHandlerTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/StandardTargetHandlerTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/TargetHandlerTypeTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TargetHandlerTypeTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/TargetHandler/UploadTargetHandlerTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/UploadTargetHandlerTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/AES256EncryptorTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/AES256EncryptorTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/DataDecoderTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/DataDecoderTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/KeychainTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/KeychainTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/MockDataDecoder.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockDataDecoder~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/MockKeychain.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/MockKeychain~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/OptionalUnwrapTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/OptionalUnwrapTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/ParametersTypeTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/ParametersTypeTests~partial.swiftmodule"
+  },
+  "/Users/lehoanghuy/APIService-Interceptor/APIService-InterceptorTests/Utilities/TokenProviderTests.swift" : {
+    "const-values" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.swiftconstvalues",
+    "dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.d",
+    "diagnostics" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.dia",
+    "index-unit-output-path" : "/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.o",
+    "llvm-bc" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.bc",
+    "object" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.o",
+    "swift-dependencies" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests.swiftdeps",
+    "swiftmodule" : "/Users/lehoanghuy/APIService-Interceptor/build/APIService-Interceptor.build/Debug-iphoneos/APIService-InterceptorTests.build/Objects-normal/arm64/TokenProviderTests~partial.swiftmodule"
+  }
+}
