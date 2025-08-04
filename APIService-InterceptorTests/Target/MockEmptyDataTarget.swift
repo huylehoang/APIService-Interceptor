@@ -10,4 +10,4 @@ struct MockEmptyDataTarget: EmptyDataTargetType {
     var parameters: [String: Any]?
     var body: HTTPBody?
     var headers: [String: String]?
-} 
+}

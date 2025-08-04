@@ -278,7 +278,7 @@ final class TargetHandlerTypeTests: XCTestCase {
     }
 }
 
-struct CustomData: Codable {
+struct CustomData: Codable, Equatable {
     let id: Int
     let name: String
 }

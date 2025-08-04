@@ -39,4 +39,4 @@ class MockUploadTarget: UploadTargetType {
         }
         return request
     }
-} 
+}

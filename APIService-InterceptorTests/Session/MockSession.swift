@@ -8,7 +8,7 @@ class MockSession: Session {
     var mockDownloadError: ApiError?
     var mockUploadResult: (Data, URLResponse)?
     var mockUploadError: ApiError?
-
+    
     func data(for request: URLRequest) async throws -> (Data, URLResponse) {
         if let error = mockDataError {
             throw error
@@ -18,7 +18,7 @@ class MockSession: Session {
         }
         return result
     }
-
+    
     func download(
         for request: URLRequest,
         delegate: URLSessionTaskDelegate?
@@ -31,7 +31,7 @@ class MockSession: Session {
         }
         return result
     }
-
+    
     func upload(
         for request: URLRequest,
         from bodyData: Data,

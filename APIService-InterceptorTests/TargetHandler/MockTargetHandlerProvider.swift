@@ -10,4 +10,4 @@ final class MockTargetHandlerProvider: TargetHandlerProviderType {
     init() {
         mockHandler = MockTargetHandler()
     }
-} 
+}

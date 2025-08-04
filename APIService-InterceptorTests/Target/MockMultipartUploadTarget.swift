@@ -59,4 +59,4 @@ final class MockMultipartUploadTarget: MultipartUploadTargetType {
         }
         return request
     }
-} 
+}

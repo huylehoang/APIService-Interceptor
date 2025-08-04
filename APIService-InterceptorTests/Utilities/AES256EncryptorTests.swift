@@ -9,7 +9,7 @@ final class AES256EncryptorTests: XCTestCase {
         let encryptor = try AES256Encryptor(key: key, iv: iv)
         XCTAssertNotNil(encryptor)
     }
-
+    
     func testAES256EncryptorInitializationWithInvalidKeySize() {
         let invalidKey = Data(repeating: 1, count: 8)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -22,7 +22,7 @@ final class AES256EncryptorTests: XCTestCase {
             XCTFail("Expected AES256EncryptorError but got \(error)")
         }
     }
-
+    
     func testAES256EncryptorInitializationWithInvalidIVSize() {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let invalidIV = Data(repeating: 2, count: 8)
@@ -35,7 +35,7 @@ final class AES256EncryptorTests: XCTestCase {
             XCTFail("Expected AES256EncryptorError but got \(error)")
         }
     }
-
+    
     func testEncryptAndDecryptSimpleData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -45,7 +45,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptEmptyData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -55,7 +55,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptLargeData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -65,7 +65,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptUnicodeData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -75,7 +75,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptJSONData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -89,7 +89,7 @@ final class AES256EncryptorTests: XCTestCase {
         XCTAssertEqual(decryptedJSON?["age"] as? Int, 30)
         XCTAssertEqual(decryptedJSON?["city"] as? String, "New York")
     }
-
+    
     func testEncryptAndDecryptWithDifferentKeyIV() throws {
         let key1 = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv1 = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -106,7 +106,7 @@ final class AES256EncryptorTests: XCTestCase {
         XCTAssertEqual(decryptedData1, originalData)
         XCTAssertEqual(decryptedData2, originalData)
     }
-
+    
     func testEncryptAndDecryptWithRandomKeyIV() throws {
         let key = Data((0..<kCCKeySizeAES128).map { _ in UInt8.random(in: 0...255) })
         let iv = Data((0..<kCCBlockSizeAES128).map { _ in UInt8.random(in: 0...255) })
@@ -116,7 +116,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptWithSpecialCharacters() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -126,7 +126,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testEncryptAndDecryptWithBinaryData() throws {
         let key = Data(repeating: 1, count: kCCKeySizeAES128)
         let iv = Data(repeating: 2, count: kCCBlockSizeAES128)
@@ -136,7 +136,7 @@ final class AES256EncryptorTests: XCTestCase {
         let decryptedData = try encryptor.decrypt(encryptedData)
         XCTAssertEqual(decryptedData, originalData)
     }
-
+    
     func testAES256EncryptorErrorDescriptions() {
         XCTAssertEqual(
             AES256EncryptorError.keyGenerationFailed.errorDescription,
@@ -155,7 +155,7 @@ final class AES256EncryptorTests: XCTestCase {
             "AES256 - Invalid Input"
         )
     }
-
+    
     func testAES256EncryptorErrorEquatable() {
         XCTAssertEqual(
             AES256EncryptorError.keyGenerationFailed,

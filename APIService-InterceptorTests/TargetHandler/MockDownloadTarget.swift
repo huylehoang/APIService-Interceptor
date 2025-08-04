@@ -59,4 +59,4 @@ final class MockDownloadTarget: DownloadTargetType {
         }
         return request
     }
-} 
+}

@@ -3,34 +3,106 @@ import Network
 
 // Protocol to abstract network monitoring for testing
 protocol NetworkMonitorType: AnyObject {
+    var pathStatusUpdateHandler: ((NWPath.Status) -> Void)? { get set }
+    var currentPathStatus: NWPath.Status { get }
     func start(queue: DispatchQueue)
     func cancel()
-    var pathUpdateHandler: (@Sendable (NWPath) -> Void)? { get set }
 }
 
-extension NWPathMonitor: NetworkMonitorType {}
+final class NetworkPathMonitor: NetworkMonitorType {
+    var pathStatusUpdateHandler: ((NWPath.Status) -> Void)?
+
+    var currentPathStatus: NWPath.Status {
+        monitor.currentPath.status
+    }
+
+    private let monitor: NWPathMonitor
+
+    init(monitor: NWPathMonitor = NWPathMonitor()) {
+        self.monitor = monitor
+        monitor.pathUpdateHandler = { [weak self] path in
+            self?.pathStatusUpdateHandler?(path.status)
+        }
+    }
+
+    func start(queue: DispatchQueue) {
+        monitor.start(queue: queue)
+    }
+
+    func cancel() {
+        monitor.cancel()
+    }
+}
+
+// Protocol to abstract network connectivity waiting for testing
+protocol NetworkConnectivityWaiterType {
+    func waitForNetworkConnectivity() async throws
+}
+
+final class NetworkConnectivityWaiter: NetworkConnectivityWaiterType {
+    private let monitor: NetworkMonitorType
+    private let timeoutDuration: TimeInterval
+    private let queue = DispatchQueue(label: "NetworkMonitorQueue")
+    
+    init(
+        timeoutDuration: TimeInterval = 10,
+        monitor: NetworkMonitorType = NetworkPathMonitor()
+    ) {
+        self.timeoutDuration = timeoutDuration
+        self.monitor = monitor
+    }
+    
+    deinit {
+        monitor.cancel()
+    }
+    
+    func waitForNetworkConnectivity() async throws {
+        // Use withCheckedContinuation to wait until network is available
+        typealias Continuation = CheckedContinuation<Void, Error>
+        try await withCheckedThrowingContinuation { (continuation: Continuation) in
+            // Check current network status first
+            let currentPath = monitor.currentPathStatus
+            if currentPath == .satisfied {
+                // Network is already available, resume immediately
+                continuation.resume()
+                return
+            }
+            
+            monitor.start(queue: queue)
+            // Define a DispatchWorkItem for handling the timeout if network is unavailable
+            let timeoutWorkItem = DispatchWorkItem { [weak self] in
+                // Stop monitoring on timeout
+                self?.monitor.pathStatusUpdateHandler = nil
+                self?.monitor.cancel()
+                continuation.resume(throwing: ApiError.networkRetryTimeout)
+            }
+            // Schedule the timeout work item to execute after the timeout duration
+            queue.asyncAfter(deadline: .now() + timeoutDuration, execute: timeoutWorkItem)
+            monitor.pathStatusUpdateHandler = { [weak self] status in
+                if status == .satisfied {
+                    self?.monitor.pathStatusUpdateHandler = nil
+                    self?.monitor.cancel()
+                    timeoutWorkItem.cancel() // Cancel the timeout work item
+                    continuation.resume()
+                }
+            }
+        }
+    }
+}
 
 final class NetworkRetryInterceptor: InterceptorType {
     private let maxRetries: Int
     private let delayBetweenRetries: TimeInterval
-    private let timeoutDuration: TimeInterval
-    private let monitor: NetworkMonitorType
-    private let queue = DispatchQueue(label: "NetworkMonitorQueue")
+    private let connectivityWaiter: NetworkConnectivityWaiterType
 
     init(
         maxRetries: Int = 1,
         delayBetweenRetries: TimeInterval = 1,
-        timeoutDuration: TimeInterval = 10,
-        monitor: NetworkMonitorType = NWPathMonitor()
+        connectivityWaiter: NetworkConnectivityWaiterType
     ) {
         self.maxRetries = maxRetries
         self.delayBetweenRetries = delayBetweenRetries
-        self.timeoutDuration = timeoutDuration
-        self.monitor = monitor
-    }
-
-    deinit {
-        monitor.cancel()
+        self.connectivityWaiter = connectivityWaiter
     }
 
     func intercept<T: TargetType>(
@@ -43,26 +115,32 @@ final class NetworkRetryInterceptor: InterceptorType {
             return result
         }
         var attempts = 0
+        var lastError = error
         // Retry logic
         while attempts < maxRetries {
             attempts += 1
             do {
                 // Wait for network connectivity
-                try await waitForNetworkConnectivity()
-                // Wait before retrying
-                try await Task.sleep(nanoseconds: UInt64(delayBetweenRetries * 1_000_000_000))
-                // Attempt to execute the retry closure
-                return try await retryClosure()
-            } catch {
-                // Do not log the error; continue to the next retry attempt
-                if attempts >= maxRetries {
-                    // Return the failure only after all retries are exhausted
-                    return .failure(error)
+                try await connectivityWaiter.waitForNetworkConnectivity()
+                // Wait before retrying (except for the first attempt)
+                if attempts > 1 {
+                    try await Task.sleep(nanoseconds: UInt64(delayBetweenRetries * 1_000_000_000))
                 }
+                // Attempt to execute the retry closure
+                let retryResult = try await retryClosure()
+                // If retry was successful, return the result
+                return retryResult
+            } catch {
+                lastError = error
+                // If we've exhausted all retries, return the last error
+                if attempts >= maxRetries {
+                    return .failure(lastError)
+                }
+                // Continue to next iteration for more retries
             }
         }
-        // If all retries failed, return the original result
-        return result
+        // If we get here, all retries failed
+        return .failure(lastError)
     }
 }
 
@@ -71,30 +149,5 @@ private extension NetworkRetryInterceptor {
         let nsError = error as NSError
         return nsError.domain == NSURLErrorDomain &&
         nsError.code == NSURLErrorNotConnectedToInternet
-    }
-
-    func waitForNetworkConnectivity() async throws {
-        // Use withCheckedContinuation to wait until network is available
-        typealias Continuation = CheckedContinuation<Void, Error>
-        try await withCheckedThrowingContinuation { (continuation: Continuation) in
-            monitor.start(queue: queue)
-            // Define a DispatchWorkItem for handling the timeout if network is unavailable
-            let timeoutWorkItem = DispatchWorkItem { [weak self] in
-                // Stop monitoring on timeout
-                self?.monitor.pathUpdateHandler = nil
-                self?.monitor.cancel()
-                continuation.resume(throwing: ApiError.networkRetryTimeout)
-            }
-            // Schedule the timeout work item to execute after the timeout duration
-            queue.asyncAfter(deadline: .now() + timeoutDuration, execute: timeoutWorkItem)
-            monitor.pathUpdateHandler = { [weak self] path in
-                if path.status == .satisfied {
-                    self?.monitor.pathUpdateHandler = nil
-                    self?.monitor.cancel()
-                    timeoutWorkItem.cancel() // Cancel the timeout work item
-                    continuation.resume()
-                }
-            }
-        }
     }
 }

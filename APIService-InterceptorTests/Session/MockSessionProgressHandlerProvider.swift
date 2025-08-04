@@ -31,4 +31,4 @@ class MockSessionProgressHandler: NSObject, SessionProgressHandlerType {
         let progress = Double(totalBytesWritten) / Double(totalBytesExpectedToWrite)
         progressHandler?(progress)
     }
-} 
+}

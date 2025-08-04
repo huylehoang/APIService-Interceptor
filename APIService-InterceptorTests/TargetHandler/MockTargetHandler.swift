@@ -53,7 +53,7 @@ class MockTargetHandler2: TargetHandlerType {
 
 class MockTargetHandler3: TargetHandlerType {
     var next: TargetHandlerType?
-    
+
     func handle<T: TargetType>(target: T) async throws -> TargetResponse<T.DataType> {
         throw ApiError.unknown
     }

@@ -14,13 +14,13 @@ class MockFileManager: FileManagerType {
     var removeItemError: ApiError = .unknown
     var removeItemCalled = false
     var removeItemURL: URL?
-    
+
     func fileExists(atPath path: String) -> Bool {
         fileExistsCalled = true
         fileExistsPath = path
         return fileExistsResult
     }
-    
+
     func moveItem(at srcURL: URL, to dstURL: URL) throws {
         moveItemCalled = true
         moveItemSrcURL = srcURL
@@ -29,7 +29,7 @@ class MockFileManager: FileManagerType {
             throw moveItemError
         }
     }
-    
+
     func removeItem(at url: URL) throws {
         removeItemCalled = true
         removeItemURL = url

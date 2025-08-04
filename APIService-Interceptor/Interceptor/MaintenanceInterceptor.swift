@@ -1,6 +1,6 @@
 import Foundation
 
-final class MaintenaceInterceptor: InterceptorType {
+final class MaintenanceInterceptor: InterceptorType {
     typealias IsMaintenanceClosure = () async -> Bool
     private let isMaintenanceClosure: IsMaintenanceClosure
 
